@@ -1,5 +1,3 @@
-## Tricks for selection and vim surround
-
 You must install the [vim-surround](https://github.com/tpope/vim-surround) to apply the tricks.
 Also need to make sure that you are on the `normal` mode before you try.
 
