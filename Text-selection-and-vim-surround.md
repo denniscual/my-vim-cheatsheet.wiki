@@ -56,6 +56,17 @@ Then press `S` + `<article>` will surround the elements by the `article`.
   </article>
 ```
 
+Place the cursor at the `header` element or any line as long the cursor is not placed
+on other element, then press `dst`, this will delete the `header`. 
+
+```html
+  <article>
+      <h1>Vim</h1>
+      <p>A clever boy</p>
+  </article>
+```
+
+
 #### Resources
 - [vim surround](https://github.com/tpope/vim-surround)
 - [Vim, changing a tag around a word in HTML mode](https://medium.com/@FrancoPasut/vim-changing-a-tag-around-a-world-in-html-mode-155b3c424d5f#:~:text=In%20Vim%20HTML%20mode%20if,by%20the%20specific%20desired%20tag.)
