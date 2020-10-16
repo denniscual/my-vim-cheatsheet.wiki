@@ -57,3 +57,8 @@ Then press `S` + `<article>` will surround the elements by the `article`.
      </header>
   </article>
 ```
+
+#### Resources
+- [vim surround](https://github.com/tpope/vim-surround)
+- [Vim, changing a tag around a word in HTML mode](https://medium.com/@FrancoPasut/vim-changing-a-tag-around-a-world-in-html-mode-155b3c424d5f#:~:text=In%20Vim%20HTML%20mode%20if,by%20the%20specific%20desired%20tag.)
+- [Vim: surround a list of sentences with HTML tags](https://medium.com/@FrancoPasut/vim-surround-a-list-of-sentences-with-tags-1ce08b8c1ce2)
